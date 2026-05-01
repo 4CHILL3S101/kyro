@@ -1,0 +1,19 @@
+{
+  "name": "@mrt_dev/kyro-react",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "peerDependencies": {
+    "react": ">=18"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts",
+    "dev": "tsup src/index.ts --watch"
+  },
+   "compilerOptions": {
+    "ignoreDeprecations": "6.0"
+  }
+}
