@@ -1,0 +1,14 @@
+{
+  "name": "@mrt_dev/kyro-core",
+  "version": "0.0.1",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts"
+  },
+   "compilerOptions": {
+    "ignoreDeprecations": "6.0"
+  }
+}
