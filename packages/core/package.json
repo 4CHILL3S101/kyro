@@ -10,5 +10,20 @@
   },
    "compilerOptions": {
     "ignoreDeprecations": "6.0"
-  }
+  },
+  "keywords": [
+  "kyro",
+  "http client",
+  "fetch wrapper",
+  "middleware",
+  "typescript",
+  "axios alternative",
+  "http request",
+  "api client",
+  "request library",
+  "javascript http",
+  "node http client",
+  "frontend http",
+  "react http client"
+]
 }
